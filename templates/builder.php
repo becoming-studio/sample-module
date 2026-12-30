@@ -18,9 +18,8 @@
   <div class="form-actions"><button class="btn" data-variant="brand"><?= e(t('Build the prompt')) ?></button></div>
 </form>
 <?php if ($prompt !== ''): ?>
-<?php // The copy block of the design package: the button copies the text of the <pre> (dist/prompt.js). ?>
+<?php // The copy block of the design package: the button copies the text of the <pre>. Every page already loads its script. ?>
 <div class="prompt"><button class="btn" data-variant="outline" data-size="sm" type="button" data-copy data-copied="<?= e(t('Copied')) ?>"><?= e(t('Copy')) ?></button><pre><?= e($prompt) ?></pre></div>
-<script src="<?= e(App\View::asset('/design/dist/prompt.js')) ?>" defer></script>
 <?php endif; ?>
 <?php if ($entries): ?>
 <div class="block-head"><h2 class="display display-sm"><?= e(t('Your topics')) ?></h2></div>
